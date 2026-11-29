@@ -68,6 +68,22 @@ function keyPressed() {
             loop()
             keyCount = 0;
             break;
+        case UP_ARROW:
+            ws -= 1;
+            prs = 3;
+            break;
+        case DOWN_ARROW:
+            ws += 1;
+            prs = 4;
+            break;
+        case LEFT_ARROW:
+            ad -= 1;
+            prs = 1;
+            break;
+        case RIGHT_ARROW:
+            ad += 1;
+            prs = 2;
+            break;
         default:
             prs = 0;
             break;
@@ -82,10 +98,6 @@ function keyPressed() {
         playerHistory.shift();
     }
     let current = { x: ad, y: ws }
-    /** "Includes" function native to javascript. Compares the number
-     * with an array and returns true/false */
-    let obstructionCheck = pxlTracker.includes(current)
-    console.log(obstructionCheck)
     /** If there IS an obstruction, return the
      *  player to the last position. */
     if (pxlTracker.find(e => e.x === current.x && e.y === current.y)) {
@@ -94,11 +106,7 @@ function keyPressed() {
         ws = playerHistory[3].y;
         playerHistory.pop();
     }
-
-
-
 }
-
 
 /** Defines the Area the Player can Move */
 function limitScreen() {
