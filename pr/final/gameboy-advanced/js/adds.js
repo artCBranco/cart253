@@ -50,7 +50,7 @@ function createFrontier() {
     let wallYRight = 26;
 
     // Draws each wall on the screen borders
-    while (wallXTop <= 13) {
+    while (wallXTop <= 25) {
         wallXTop += 1
         addPoint(wallXTop, 0, 1);
     }
@@ -62,16 +62,15 @@ function createFrontier() {
         wallYLeft -= 1
         addPoint(0, wallYLeft, 1);
 
-    } while (wallYRight >= 6) {
+    } while (wallYRight >= 2) {
         wallYRight -= 1
         addPoint(25, wallYRight, 1);
     }
 
+    addWall(14, 2, 2);
     addWall(14, 1, 2);
-    addWall(14, 2, 5);
-    addWall(17, 4, 1);
-    addWall(20, 4, 1);
-    addWall(23, 4, 1);
+
+
 
 }
 
@@ -94,8 +93,8 @@ function createWalls() {
     addWall(9, 5, 1);
     addWall(12, 5, 1);
 
-    addWall(-1, 5, 1);
-    addWall(5, -1, 2);
+
+
 
     // Corridor down
     addWall(5, 6, 2);
