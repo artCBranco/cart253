@@ -39,8 +39,6 @@ function draw() {
     drawPoint()
     drawDot()
     drawPlayer()
-    // "To move the square" string
-    drawGuide()
     // Win, loss and Blocked areas
     limitScreen()
 
