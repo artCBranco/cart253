@@ -9,8 +9,7 @@
 /** Draws the Game Control Guide */
 function drawGuide() {
     fill(typo.ink)
-    text(keyCount, cnv.w * typo.guide.x, cnv.h * typo.guide.line1)
-    //typo.str[0]
+    text(typo.str[0], cnv.w * typo.guide.x, cnv.h * typo.guide.line1)
     text(typo.str[1], cnv.w * typo.guide.x, cnv.h * typo.guide.line2)
 }
 
@@ -81,8 +80,56 @@ function drawDot() {
     }
 }
 
+/* defines previously undefined variables for the colors */
+function defineColors() {
+    // Funky colors
+    palette.bgColor.r = random(80, 250)
+    palette.bgColor.g = random(80, 250)
+    palette.bgColor.b = random(80, 250)
+    palette.buttonColor.r = random(80, 250)
+    palette.buttonColor.g = random(80, 250)
+    palette.buttonColor.b = random(80, 250)
+
+
+    // Defines the Depth as a darker shade of BG color   
+    if (palette.bgColor.r >= 1) {
+        palette.depthColor.r = constrain(palette.bgColor.r - palette.depthColor.tint, 0, 255)
+    } if (palette.bgColor.g >= 1) {
+        palette.depthColor.g = constrain(palette.bgColor.g - palette.depthColor.tint, 0, 255)
+    } if (palette.bgColor.b >= 1) {
+        palette.depthColor.b = constrain(palette.bgColor.b - palette.depthColor.tint, 0, 255)
+    }
+    // Defines the Button Depth as a darker shade of the Button color
+    if (palette.buttonColor.r >= 1) {
+        palette.shdwColor.r = constrain(palette.buttonColor.r - palette.shdwColor.tint, 0, 255)
+    } if (palette.buttonColor.g >= 1) {
+        palette.shdwColor.g = constrain(palette.buttonColor.g - palette.shdwColor.tint, 0, 255)
+    } if (palette.buttonColor.b >= 1) {
+        palette.shdwColor.b = constrain(palette.buttonColor.b - palette.shdwColor.tint, 0, 255)
+    }
+    // Defines the Button Depth as a darker shade of the Button color
+    if (palette.buttonColor.r >= 1) {
+        palette.prsColor.r = constrain(palette.buttonColor.r - palette.prsColor.tint, 0, 255)
+    } if (palette.buttonColor.g >= 1) {
+        palette.prsColor.g = constrain(palette.buttonColor.g - palette.prsColor.tint, 0, 255)
+    } if (palette.buttonColor.b >= 1) {
+        palette.prsColor.b = constrain(palette.buttonColor.b - palette.prsColor.tint, 0, 255)
+    }
+    // Shortens the color variables into a single input.
+    palette.bg = color(palette.bgColor.r, palette.bgColor.g, palette.bgColor.b);
+    palette.button = color(palette.buttonColor.r, palette.buttonColor.g, palette.buttonColor.b);
+    palette.screen = color(palette.screenColor.r, palette.screenColor.g, palette.screenColor.b);
+
+    palette.depth = color(palette.depthColor.r, palette.depthColor.g, palette.depthColor.b);
+    palette.shdw = color(palette.shdwColor.r, palette.shdwColor.g, palette.shdwColor.b);
+    palette.prs = color(palette.prsColor.r, palette.prsColor.g, palette.prsColor.b);
+}
+
 /** Draw the Background */
 function drawBg() {
+
+    background(palette.bg);
+
     //3D Depth
     fill(palette.depth)
     square(cnv.w * half - offHalf, cnv.h * (screenHeight) + offset, cnv.h * (screenSize) + offset + map(cnv.h, 0, pxl.maxRes * half, 0, offset), offset)
@@ -92,7 +139,7 @@ function drawBg() {
     rect(cnv.w * 0.99, cnv.h * half, cnv.w * 0.02, cnv.h)
 
     //Green Screen
-    fill(palette.screen.r, palette.screen.g, palette.screen.b)
+    fill(palette.screen)
     square(cnv.w * half, cnv.h * (screenHeight) + offHalf + map(cnv.h, 0, pxl.maxRes * half, 0, offset), cnv.h * (screenSize) + offset, offset)
 
     // Draw the 3D button shadows
@@ -114,16 +161,24 @@ function drawBg() {
 function drawBtnBack(x, y, size) {
     const typeWidth = 0.68
     push()
+
     //Draws a background behind the string
     fill(palette.bg)
     rect(cnv.w * typeWidth, cnv.h * 0.825, 100, 50)
+
+    // Color of the text
+    if (palette.bgColor.r > 150 || palette.bgColor.g > 150 || palette.bgColor.b > 150) {
+        fill(typo.ink)
+    } else {
+        fill(typo.white)
+    }
+
     //"Restart" string above button
-    fill(typo.ink)
     textSize(map(cnv.h, offset, pxl.maxRes, offset, typo.size.h4))
     text(typo.str[2], cnv.w * typeWidth, cnv.h * 0.825)
     pop()
 
-    fill(palette.shdw.r, palette.shdw.g, palette.shdw.b)
+    fill(palette.shdw)
     // Horizontal Arrows
     rect(cnv.w * (gameboy.posX + x), cnv.h * (gameboy.posY + y), cnv.h * gameboy.sizeX * size, cnv.h * gameboy.sizeY * size, offset)
     // Vertical Arrow
@@ -142,13 +197,13 @@ function drawBtn(x, y, size) {
     const gapY = 0.046
 
     // Base red color
-    fill(palette.btn.r, palette.btn.g, palette.btn.b)
+    fill(palette.button)
 
     //Arrow Left
     push()
     // If button pressed, change the color.
     if (prs === 1) {
-        fill(palette.prs.r, palette.prs.g, palette.prs.b)
+        fill(palette.prs)
     }
     rect(cnv.w * (gameboy.posX + x) * (center - gapX), cnv.h * (gameboy.posY + y), cnv.h * gameboy.sizeX * size / 3, cnv.h * gameboy.sizeY * size, offset)
     pop()
@@ -157,7 +212,7 @@ function drawBtn(x, y, size) {
     push()
     // If button pressed, change color
     if (prs === 2) {
-        fill(palette.prs.r, palette.prs.g, palette.prs.b)
+        fill(palette.prs)
     }
     rect(cnv.w * (gameboy.posX + x) * (center + gapX), cnv.h * (gameboy.posY + y), cnv.h * gameboy.sizeX * size / 3, cnv.h * gameboy.sizeY * size, offset)
     pop()
@@ -166,7 +221,7 @@ function drawBtn(x, y, size) {
     push()
     // If button pressed, change color
     if (prs === 3) {
-        fill(palette.prs.r, palette.prs.g, palette.prs.b)
+        fill(palette.prs)
     }
     rect(cnv.w * (gameboy.posX + x) * center, cnv.h * (gameboy.posY + y) * (center - gapY), cnv.h * gameboy.sizeX * size / 2.75, cnv.h * gameboy.sizeY * size, offset)
     pop()
@@ -175,7 +230,7 @@ function drawBtn(x, y, size) {
     push()
     // If button pressed, change color
     if (prs === 4) {
-        fill(palette.prs.r, palette.prs.g, palette.prs.b)
+        fill(palette.prs)
     }
     rect(cnv.w * (gameboy.posX + x) * center, cnv.h * (gameboy.posY + y) * (center + gapY), cnv.h * gameboy.sizeX * size / 2.75, cnv.h * gameboy.sizeY * size, offset)
     pop()
@@ -184,7 +239,7 @@ function drawBtn(x, y, size) {
     push()
     // If button pressed, change color
     if (prs === 5) {
-        fill(palette.prs.r, palette.prs.g, palette.prs.b)
+        fill(palette.prs)
     }
     rect(cnv.w * (gameboy.posX + (gameboy.gap + (size * 0.1)) + x), cnv.h * (gameboy.posY + y), cnv.h * gameboy.sizeX * size, cnv.h * gameboy.sizeY * size, offset)
     pop()

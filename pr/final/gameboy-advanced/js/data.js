@@ -13,7 +13,7 @@ const cnv = {
     r: 0.75,
     /** Canvas Width */
     w: 0,
-}
+};
 
 // Canvas Width calculation
 cnv.w = cnv.h * cnv.r;
@@ -21,10 +21,15 @@ cnv.w = cnv.h * cnv.r;
 
 /** Anything related to Typography */
 const typo = {
+    /** Array with ALL the text strings */
+    str: ["To move the square:", "[ W ] [ A ] [ S ] [ D ]", "restart [R]", "Press [R] to restart", "Congratulations,", "you won!", "Oh no!", "You lost..."],
+
     /** Font */
     type: 'Handjet',
     /** Color Black */
     ink: 40,
+    white: 250,
+
     /** Hierarchy */
     size: {
         /** Hierarchy */
@@ -37,12 +42,11 @@ const typo = {
         h4: 32,
     },
 
-    /** Array with ALL the text strings */
-    str: ["To move the square:", "[ W ] [ A ] [ S ] [ D ]", "restart [R]", "Press [R] to restart", "Congratulations,", "you won!", "Oh no!", "You lost..."],
     /** Line Height */
     line1: 0.35,
     /** Line Height */
     line2: 0.4,
+
     /** Game Guide text */
     guide: {
         /** Position on Canvas */
@@ -52,51 +56,64 @@ const typo = {
         /** Line Height */
         line2: .16,
     },
-}
+};
 
 /** Controls the color palette of the game(Added) */
-const palette = {
-    /** Background Color */
-    bg: 100,
-    /** 3D depth color */
-    depth: 90,
+let palette = {
+    /** Background Color, taken from gameboy.r/g/b */
+    bg: 0,
+    /** Gameboy depth color */
+    depth: 0,
+    /** Gameboy screen color */
+    screen: 0,
+    /** Button color */
+    button: undefined,
+    /** Button Depth color */
+    shdw: undefined,
+    /** Color of button when pressed */
+    prs: undefined,
+
+    /** Stores the background color */
+    bgColor: {
+        r: 0,
+        g: 0,
+        b: 150,
+    },
     /** Screen color */
-    screen: {
-        /** Red */
+    screenColor: {
         r: 117,
-        /** Green */
         g: 166,
-        /** Blue */
         b: 72,
     },
-    /** Button color */
-    btn: {
-        /** Red */
+    /** Stores the button colors */
+    buttonColor: {
         r: 255,
-        /** Green */
         g: 0,
-        /** Blue */
         b: 0,
     },
-    /** Button 3d Side color */
-    shdw: {
-        /** Red */
-        r: 150,
-        /** Green */
-        g: 0,
-        /** Blue */
-        b: 0,
+
+    /** Stores the background depth color */
+    depthColor: {
+        r: undefined,
+        g: undefined,
+        b: undefined,
+        tint: 50,
     },
-    /** Color of button when pressed */
-    prs: {
-        /** Red */
-        r: 200,
-        /** Green */
-        g: 0,
-        /** Blue */
-        b: 0,
+    /** Stores the button depth colors */
+    shdwColor: {
+        r: undefined,
+        g: undefined,
+        b: undefined,
+        tint: 175,
+    },
+    prsColor: {
+        r: undefined,
+        g: undefined,
+        b: undefined,
+        tint: 75,
     },
 }
+
 
 /** Objective (Win/Loss) coordinates */
 const interact = {
