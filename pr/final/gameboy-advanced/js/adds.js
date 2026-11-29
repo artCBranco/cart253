@@ -1,6 +1,6 @@
 /** Array that tracks the position of all black pixels in the screen */
 let pxlTracker = [];
-
+let interactTracker = [];
 // Pixel Tracker
 
 /** Creates each individual Pixel coordinates */
@@ -22,31 +22,52 @@ function addPoint(x, y) {
     pxlTracker.push(createCoordinates(piX, piY))
 }
 
+/** Adds the Coordinates of each Interacteable pixel to an Array*/
+function addInteract(x, y) {
+    /** Limits the horizontal parameter to be within the pixel limit */
+    let piX = constrain(x, 0, pxl.max);
+    /** Limits the vertical parameter to be within the pixel limit */
+    let piY = constrain(y, 0, pxl.max);
+    interactTracker.push(createCoordinates(piX, piY))
+}
+
 //Obstacles
 /** Draws any win/loss pixels */
-function addObstacles() {
-    addPoint(pxl.loss.x, pxl.loss.y, 1)
-    addPoint(pxl.win.x, pxl.win.y, 1)
+function createInteract() {
+    addInteract(interact.loss.x, interact.loss.y)
+    addInteract(interact.win.x, interact.win.y)
 }
 
 /** Draws the black pixel border */
-function addFrontier() {
-    /** Number of Horizontal walls */
-    let wallX = -1;
-    /** Number of Vertical walls */
-    let wallY = -1;
+function createFrontier() {
+    /** Number of Horizontal Top walls */
+    let wallXTop = -1;
+    /** Number of Horizontal Bottom walls */
+    let wallXBottom = -1;
+    /** Number of Vertical Left walls */
+    let wallYLeft = -1;
+    /** Number of Vertical Right walls */
+    let wallYRight = -1;
 
     // Draws each wall on the screen borders
-    while (wallX <= 25) {
-        wallX += 1
-        addPoint(wallX, 0, 1);
-        addPoint(wallX, 25, 1);
+    while (wallXTop <= 25) {
+        wallXTop += 1
+        addPoint(wallXTop, 0, 1);
     }
-    while (wallY <= 25) {
-        wallY += 1
-        addPoint(0, wallY, 1);
-        addPoint(25, wallY, 1);
+    while (wallXBottom <= 22) {
+        wallXBottom += 1
+        addPoint(wallXBottom, 25, 1);
     }
+    while (wallYLeft <= 25) {
+        wallYLeft += 1
+        addPoint(0, wallYLeft, 1);
+
+    } while (wallYRight <= 25) {
+        wallYRight += 1
+        addPoint(25, wallYRight, 1);
+
+    }
+    addPoint(23, 24, 1);
 }
 
 /** Draws a wall */

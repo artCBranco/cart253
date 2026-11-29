@@ -143,7 +143,60 @@ TODO:
 
 ---
 
-## *Journal 11: Final #3 - Date:*
+## *Journal 11: Final #3 - Date:28-11-2026*
+
+<small>Using this as a debugging brainstorm because I'm running into some issues.</small>
+
+> ![Gameboy as it looks now:](./assets/images/debugging-gameboy.png)
+
+All the static "pixels" (points) on screen (That is, the 3-pixel wall and the black border) are **pushing **their coordinates on an Array upon setup. These coordinates are a `{x: number, y: number}` object where the number is constrained to be within a range of 0 to 25. (Because the gameboy has a 25x25 pixels screen size)
+
+To move the player, I have a set of variables that controls it's horizontal and vertical movement
+
+`ad` = horizontal movement, from 0 to 25
+`ws` = vertical movement, from 0 to 25
+
+By pressing the corresponding letters, I add to that variable `+1` or `-1`. 
+
+Now's the hard part:
+
+I'm using an array to track the player's *last* few positions. At every draw, it pushes the current ad and ws values as a `{x: number, y: number}` object (And delete older positions from the array to not lag the computer)
+
+I'm doing that because when the player moves,  I want it to "check" if it's coordinates will be obstructed by a wall or an obstacle. (To avoid it just running through walls. The idea is, if it passes the check, there is no obstruction and the player moves forward. If it doesn't, there IS a wall and the player should return to where they were *before* moving. 
+
+I'm using a function called `arr.includes()`, which apparently is part of the javascript library, to check if the pixel array includes the player's current `{x: number, y: number}` object.
+
+Through `console.log`, I can see that the array IS filled with all the correct coordinates of all the walls. But the IF statement is *always* returning false regardless of whether the player is standing on a wall or not. 
+
+Any ideas why the `arr.includes()` function is always returning 'false'?
+
+Answer: Yes. Used a `console.log(playerHistory)` and both on draw and on the keyPressed function, the result is that the array is filled with `{x:1, y:1}` objects. 
+
+Thoughts: This may be due to `ad` and `ws` being defined as 1 upon startup?
+
+Answer: Yes. If ad and ws variables are changed to `undefined` and then updated to 1 within keyPressed, the array now displays {x: undefined, y: undefined} objects.
+
+Observation: The `Array.push()` is pushing the global ad and ws variables, but doesn't recognize the values defined with `keyPressed`.
+
+Thought: If `Arr.push()` is having issues with a global variable, transform it into a local variable. `randomVariable = ad`, then `arr.push(randomVariable)`. Does it work?
+
+BUG FOUND: 
+
+`PlayerHistory.push()` was pushing a variable called `PlayerRecall = {x: ad, y: ws}` but that variable was defined OUTSIDE as a global. So it would be defined at startup and only ever read the starting coordinates. 
+
+SOLUTION:
+
+Move it into keyPressed. `console.log` is now correctly displaying the player's last 5 coordinates.
+
+ISSUE FOUND:
+
+IF statement checking for obstruction still not working. Displays "False" constantly, even when it should be true.
+
+BUG FOUND (Unrelated):
+
+Minor issue with the Array index. Player was returning to index 1 position, since it was assumed that new coordinates would go to index 0, but new coordinates are being pushed to the <i>end</i> of the array, on index 5. So the last position would be index 4.
+
+NOTE: Through `console.log()` I can CLEARLY see that `pxlTracker[107] = {x:6,y:5}` and `playerHistory[5]={x:6,y:5}`, this is frustrating. Why isn't the code reading this?
 
 ---
 

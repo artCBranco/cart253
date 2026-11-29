@@ -1,14 +1,17 @@
 /** Stores the player's last positions*/
 let playerHistory = [];
 
+
 /** Returns the player's current position*/
 function calculatePlayerPos() {
+
+    /** ad/ws: A number from 0 to 25,
+     * representing the coordinates of the player on a 25x25 grid */
     let playX = pxl.cornerX + pxl.x * constrain(ad, 0, pxl.max);
-    let plaY = pxl.cornerX + pxl.y * constrain(ws, 0, pxl.max);
-    /*if (pxlTracker.includes({ playX, plaY }) === true) {
-        playX = playerHistory[4].x;
-        plaY = playerHistory[4].y;
-    }*/
+
+    /** ad/ws: A number from 0 to 25,
+     * representing the coordinates of the player on a 25x25 grid */
+    let plaY = pxl.cornerY + pxl.y * constrain(ws, 0, pxl.max);
     return { x: playX, y: plaY };
 }
 
@@ -29,10 +32,12 @@ function drawPlayer() {
 
 /** The function containing Game Controls. */
 function keyPressed() {
+    console.log(playerHistory)
     // Gameboy Button Color Change
     prs = 0;
     // Total Amount of Moves
     keyCount += 1;
+
 
 
     /** Game Controls
@@ -57,8 +62,8 @@ function keyPressed() {
             prs = 2;
             break;
         case 'r':
-            ad = 0;
-            ws = 0;
+            ad = interact.startingX;
+            ws = interact.startingY;
             prs = 5;
             loop()
             keyCount = 0;
@@ -67,11 +72,26 @@ function keyPressed() {
             prs = 0;
             break;
     }
-
+    let PlayerRecall = {
+        x: ad,
+        y: ws,
+    }
     // Adds the Current Position to the Array and removes the last one
-    playerHistory.push({ ad, ws });
-    if (playerHistory.lenght > 5) {
+    playerHistory.push(PlayerRecall);
+    if (playerHistory.length > 5) {
         playerHistory.shift();
+    }
+
+    let current = { x: ad, y: ws }
+    /** "Includes" function native to javascript. Compares the number
+     * with an array and returns true/false */
+    let obstructionCheck = pxlTracker.includes(current, 0)
+    console.log(obstructionCheck)
+    /** If there IS an obstruction, return the
+     *  player to the last position. */
+    if (obstructionCheck === true) {
+        ad = playerHistory[3].x;
+        ws = playerHistory[3].y;
     }
 }
 
@@ -79,12 +99,12 @@ function keyPressed() {
 /** Defines the Area the Player can Move */
 function limitScreen() {
     //loss()  SWITCH TO CONSTANT
-    if (ad === pxl.win.x && ws === pxl.win.y) {
+    if (ad === interact.win.x && ws === interact.win.y) {
         drawWin()
         noLoop()
     }
     //Win()
-    else if (ad === pxl.loss.x && ws === pxl.loss.y) {
+    else if (ad === interact.loss.x && ws === interact.loss.y) {
         drawLoss()
         noLoop()
     }

@@ -40,13 +40,13 @@ const typo = {
     /** Array with ALL the text strings */
     str: ["To move the square:", "[ W ] [ A ] [ S ] [ D ]", "restart [R]", "Press [R] to restart", "Congratulations,", "you won!", "Oh no!", "You lost..."],
     /** Line Height */
-    line1: 0.3,
+    line1: 0.35,
     /** Line Height */
-    line2: 0.36,
+    line2: 0.4,
     /** Game Guide text */
     guide: {
         /** Position on Canvas */
-        x: 0.65,
+        x: 0.68,
         /** Line Height */
         line1: .12,
         /** Line Height */
@@ -98,12 +98,24 @@ const palette = {
     },
 }
 
-/** Objective (Win/Loss) coordinates 
-const objectives = {
-    winX: 24,
-    winY: 24,
-    lossX: 1,
-    lossY: 24,
+/** Objective (Win/Loss) coordinates */
+const interact = {
+    loss: {
+        /** Loss X Coordinate */
+        x: 23,
+        /** Loss Y Coordinate */
+        y: 1,
+    },
+    /** Win Coordinates */
+    win: {
+        /** Win X Coordinate */
+        x: 24,
+        /** Win Y Coordinate */
+        y: 25,
+    },
+
+    startingX: 1,
+    startingY: 1,
 }
 
 /** Wall Types */
@@ -148,24 +160,12 @@ const pxl = {
     cornerX: 0.095,
     /** Top Right corner of the screen */
     cornerY: 0.065,
-    /** Maximum Pixel size */
+    /** last Pixel in Grid */
     max: 25,
     /** Max resolution */
     maxRes: 2160,
     /** Loss Coordinates*/
-    loss: {
-        /** Loss X Coordinate */
-        x: 23,
-        /** Loss Y Coordinate */
-        y: 1,
-    },
-    /** Win Coordinates */
-    win: {
-        /** Win X Coordinate */
-        x: 24,
-        /** Win Y Coordinate */
-        y: 24,
-    },
+
 }
 
 // Calculations
@@ -186,8 +186,10 @@ const screenHeight = half - (pxl.cornerY + pxl.cornerX - pxl.y);
 const screenSize = half + pxl.cornerY + pxl.cornerX;
 
 
-let ad = 0
-let ws = 0
+let ad = interact.startingX
+let ws = interact.startingY
+
+
 
 /** Defines the Horizontal limit of the screen */
 const borderX = pxl.cornerX + pxl.x * pxl.max;

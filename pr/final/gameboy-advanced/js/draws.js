@@ -23,13 +23,14 @@ function drawWin() {
 
     //Text color
     fill(typo.ink)
+
     // Title text
     push()
     // Text Size
-    textSize(map(cnv.h, offset, pxl.maxRes, offset, typo.size.h1))
+    textSize(map(cnv.w, offset, pxl.maxRes, offset, typo.size.h1))
     // Dialogues
-    text(typo.str[4], cnv.w * half, cnv.w * typo.line1)
-    text(typo.str[5], cnv.w * half, cnv.w * typo.line2)
+    text(typo.str[4], cnv.w * half, cnv.h * typo.line1)
+    text(typo.str[5], cnv.w * half, cnv.h * typo.line2)
     pop()
 
     //Smaller restart suggestion
@@ -70,6 +71,16 @@ function drawPoint() {
         square(cnv.w * (pointX + pxl.x * point.x), cnv.h * (pointY + pxl.y * point.y), cnv.h * pxl.y, offQuart)
     }
 }
+/** Draws the pixels of any interacteables */
+function drawDot() {
+    fill(typo.ink)
+    // For every coordinates on the pxlTracker Array
+    for (let dot of interactTracker) {
+        // Draws the Square at Every coordinate
+        square(cnv.w * (pointX + pxl.x * dot.x), cnv.h * (pointY + pxl.y * dot.y), cnv.h * pxl.x * half, offQuart)
+    }
+}
+
 /** Draw the Background */
 function drawBg() {
     //3D Depth

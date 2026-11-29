@@ -23,8 +23,10 @@ function setup() {
     rectMode(CENTER);
 
     // Any code to run at Setup
-    addFrontier()
-    addObstacles()
+    createFrontier()
+    createInteract()
+    createWalls(5, 5, wall.STRAIGHT_H)
+    console.log(pxlTracker)
 }
 
 
@@ -35,7 +37,8 @@ function draw() {
     // Win, loss and Blocked areas
     limitScreen()
     // Draw Functions
-    //drawPoint()
+    drawPoint()
+    drawDot()
     drawPlayer()
 
 }
