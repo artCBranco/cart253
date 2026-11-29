@@ -27,11 +27,9 @@ function setup() {
     defineColors()
     createFrontier()
     createInteract()
-    createWalls(5, 5, wall.STRAIGHT_H)
+    createWalls()
     console.log(pxlTracker)
 }
-
-
 
 /** Main Draw Function */
 function draw() {

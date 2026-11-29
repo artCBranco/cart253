@@ -18,7 +18,6 @@ const cnv = {
 // Canvas Width calculation
 cnv.w = cnv.h * cnv.r;
 
-
 /** Anything related to Typography */
 const typo = {
     /** Array with ALL the text strings */
@@ -60,19 +59,6 @@ const typo = {
 
 /** Controls the color palette of the game(Added) */
 let palette = {
-    /** Background Color, taken from gameboy.r/g/b */
-    bg: 0,
-    /** Gameboy depth color */
-    depth: 0,
-    /** Gameboy screen color */
-    screen: 0,
-    /** Button color */
-    button: undefined,
-    /** Button Depth color */
-    shdw: undefined,
-    /** Color of button when pressed */
-    prs: undefined,
-
     /** Stores the background color */
     bgColor: {
         r: 0,
@@ -92,25 +78,40 @@ let palette = {
         b: 0,
     },
 
+
+
+    /** Background Color, taken from gameboy.r/g/b */
+    bg: undefined,
+    /** Gameboy depth color */
+    depth: undefined,
+    /** Gameboy screen color */
+    screen: undefined,
+    /** Button color */
+    button: undefined,
+    /** Button Depth color */
+    shdw: undefined,
+    /** Color of button when pressed */
+    prs: undefined,
     /** Stores the background depth color */
     depthColor: {
+        tint: 50,
         r: undefined,
         g: undefined,
         b: undefined,
-        tint: 50,
     },
     /** Stores the button depth colors */
     shdwColor: {
-        r: undefined,
-        g: undefined,
-        b: undefined,
         tint: 175,
-    },
-    prsColor: {
         r: undefined,
         g: undefined,
         b: undefined,
+    },
+    /** Stores the button press colors */
+    prsColor: {
         tint: 75,
+        r: undefined,
+        g: undefined,
+        b: undefined,
     },
 }
 
@@ -130,7 +131,6 @@ const interact = {
         /** Win Y Coordinate */
         y: 25,
     },
-
     startingX: 1,
     startingY: 1,
 }
@@ -151,6 +151,16 @@ const wall = {
     L_CORNER_Q3: 5,
     /** L corner on the Bottom Right */
     L_CORNER_Q4: 6,
+    /** T Crossing with an exit upwards*/
+    T_UP: 7,
+    /** T Crossing with an exit downwards*/
+    T_DOWN: 8,
+    /** T Crossing with an exit to the left*/
+    T_LEFT: 9,
+    /** T Crossing with an exit to the right*/
+    T_RIGHT: 10,
+    /** Intersection*/
+    INTER: 11,
 }
 
 /** Gameboy Button layout */

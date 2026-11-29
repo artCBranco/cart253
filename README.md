@@ -30,7 +30,7 @@ the larger projects and prototype.
      
   [View Online](https://artcbranco.github.io/cart253/pr/final/gameboy-advanced)
        
-  > ![Final Prototype - Gameboy Advanced](/assets/images/final-gameboy.gif)
+  > ![Final Prototype - Gameboy Advanced](/assets/images/final-gameboy-advanced.gif)
        
   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)
 
