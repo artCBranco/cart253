@@ -150,8 +150,7 @@ function drawBg() {
     // Draw the 3D button top
     drawBtn(0, 0, 1)
 
-    // "To move the square" string
-    drawGuide()
+
 }
 
 

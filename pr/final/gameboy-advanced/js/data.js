@@ -49,11 +49,11 @@ const typo = {
     /** Game Guide text */
     guide: {
         /** Position on Canvas */
-        x: 0.68,
+        x: 0.75,
         /** Line Height */
-        line1: .12,
+        line1: .075,
         /** Line Height */
-        line2: .16,
+        line2: .11,
     },
 };
 
@@ -120,9 +120,9 @@ let palette = {
 const interact = {
     loss: {
         /** Loss X Coordinate */
-        x: 23,
+        x: 4,
         /** Loss Y Coordinate */
-        y: 1,
+        y: 21,
     },
     /** Win Coordinates */
     win: {

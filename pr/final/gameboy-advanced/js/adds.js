@@ -45,12 +45,12 @@ function createFrontier() {
     /** Number of Horizontal Bottom walls */
     let wallXBottom = -1;
     /** Number of Vertical Left walls */
-    let wallYLeft = -1;
+    let wallYLeft = 26;
     /** Number of Vertical Right walls */
-    let wallYRight = -1;
+    let wallYRight = 26;
 
     // Draws each wall on the screen borders
-    while (wallXTop <= 25) {
+    while (wallXTop <= 13) {
         wallXTop += 1
         addPoint(wallXTop, 0, 1);
     }
@@ -58,98 +58,74 @@ function createFrontier() {
         wallXBottom += 1
         addPoint(wallXBottom, 25, 1);
     }
-    while (wallYLeft <= 25) {
-        wallYLeft += 1
+    while (wallYLeft >= 3) {
+        wallYLeft -= 1
         addPoint(0, wallYLeft, 1);
 
-    } while (wallYRight <= 25) {
-        wallYRight += 1
+    } while (wallYRight >= 6) {
+        wallYRight -= 1
         addPoint(25, wallYRight, 1);
-
     }
-    addPoint(23, 24, 1);
+
+    addWall(14, 1, 2);
+    addWall(14, 2, 5);
+    addWall(17, 4, 1);
+    addWall(20, 4, 1);
+    addWall(23, 4, 1);
+
 }
+
+/*function createWalls() {
+    addWall(4, 1, 1);
+
+
+
+
+
+
+
+
+}*/
 
 function createWalls() {
+    // Top Room Horizontal walls
+    addWall(3, 3, 6);
+    addWall(6, 5, 1);
+    addWall(9, 5, 1);
+    addWall(12, 5, 1);
 
-    let test = random(0, 11)
+    addWall(-1, 5, 1);
+    addWall(5, -1, 2);
 
-    addWall(4, 1, 1);
-    addWall(7, 1, 9);
-    addWall(10, 1, 9);
-    addWall(13, 1, 9);
-    addWall(16, 1, 9);
-    addWall(19, 1, 9);
-    addWall(22, 1, 9);
+    // Corridor down
+    addWall(5, 6, 2);
+    addWall(5, 10, 5);
 
-    addWall(4, 4, 9);
-    addWall(7, 4, 9);
-    addWall(10, 4, 9);
-    addWall(13, 4, 9);
-    addWall(16, 4, 9);
-    addWall(19, 4, 9);
-    addWall(22, 4, 9);
+    // Bottom left room
+    addWall(1, 17, 1);
+    addWall(4, 17, 1);
+    addWall(6, 17, 3);
+    addWall(8, 23, 2);
 
-    addWall(4, 7, 9);
-    addWall(7, 7, 9);
-    addWall(10, 7, 9);
-    addWall(13, 7, 9);
-    addWall(16, 7, 9);
-    addWall(19, 7, 9);
-    addWall(22, 7, 9);
+    // Square hole
+    addWall(3, 20, 1);
 
-    addWall(4, 10, 9);
-    addWall(7, 10, 9);
-    addWall(10, 10, 9);
-    addWall(13, 10, 9);
-    addWall(16, 10, 9);
-    addWall(19, 10, 9);
-    addWall(22, 10, 9);
+    addWall(3, 20, 6);
 
-    addWall(4, 13, 9);
-    addWall(7, 13, 9);
-    addWall(10, 13, 9);
-    addWall(13, 13, 9);
-    addWall(16, 13, 9);
-    addWall(19, 13, 9);
-    addWall(22, 13, 9);
+    //Second top-down room
+    addWall(9, 12, 1);
+    addWall(12, 12, 1);
+    addWall(14, 9, 2);
+    addWall(14, 6, 2);
 
-    addWall(4, 16, 9);
-    addWall(7, 16, 9);
-    addWall(10, 16, 9);
-    addWall(13, 16, 9);
-    addWall(16, 16, 9);
-    addWall(19, 16, 9);
-    addWall(22, 16, 9);
-
-    addWall(4, 19, 9);
-    addWall(7, 19, 9);
-    addWall(10, 19, 9);
-    addWall(13, 19, 9);
-    addWall(16, 19, 9);
-    addWall(19, 19, 9);
-    addWall(22, 19, 9);
-
-    addWall(4, 21, 9);
-    addWall(7, 21, 9);
-    addWall(10, 21, 9);
-    addWall(13, 21, 9);
-    addWall(16, 21, 9);
-    addWall(19, 21, 9);
-    addWall(22, 21, 9);
-
-    addWall(1, 4, 9);
-    addWall(1, 7, 9);
-    addWall(1, 10, 9);
-    addWall(1, 13, 9);
-    addWall(1, 16, 9);
-    addWall(1, 19, 9);
-    addWall(1, 21, 9);
-
-
-
+    // Middle wall
+    addWall(14, 13, 2);
+    addWall(14, 16, 2);
+    addWall(14, 20, 2);
+    addWall(14, 23, 2);
 
 }
+
 
 
 /** Draws a wall */
@@ -166,10 +142,10 @@ function addWall(x, y, type) {
             addPoint(x, y);
             addPoint(x + 1, y);
             addPoint(x + 2, y);
-
-            addPoint(x, y + 2);
-            addPoint(x + 1, y + 2);
-            addPoint(x + 2, y + 2);
+            /*
+                        addPoint(x, y + 2);
+                        addPoint(x + 1, y + 2);
+                        addPoint(x + 2, y + 2);*/
             break;
 
         case wall.STRAIGHT_V:
@@ -177,15 +153,15 @@ function addWall(x, y, type) {
             addPoint(x, y);
             addPoint(x, y + 1);
             addPoint(x, y + 2);
-
-            addPoint(x + 2, y);
-            addPoint(x + 2, y + 1);
-            addPoint(x + 2, y + 2);
+            /*
+                        addPoint(x + 2, y);
+                        addPoint(x + 2, y + 1);
+                        addPoint(x + 2, y + 2);*/
             break;
 
         case wall.L_CORNER_Q1:
 
-            addPoint(x, y + 2);
+            //addPoint(x, y + 2);
 
             addPoint(x + 2, y + 1);
             addPoint(x + 2, y + 2);
@@ -196,7 +172,7 @@ function addWall(x, y, type) {
 
         case wall.L_CORNER_Q2:
 
-            addPoint(x + 2, y + 2);
+            //addPoint(x + 2, y + 2);
 
             addPoint(x, y);
             addPoint(x, y + 1);
@@ -207,7 +183,7 @@ function addWall(x, y, type) {
 
         case wall.L_CORNER_Q3:
 
-            addPoint(x + 2, y);
+            //addPoint(x + 2, y);
 
             addPoint(x, y);
             addPoint(x, y + 1);
@@ -218,7 +194,7 @@ function addWall(x, y, type) {
 
         case wall.L_CORNER_Q4:
 
-            addPoint(x, y);
+            // addPoint(x, y);
 
             addPoint(x + 2, y);
             addPoint(x + 2, y + 1);

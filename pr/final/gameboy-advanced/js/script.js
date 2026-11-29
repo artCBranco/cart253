@@ -29,16 +29,19 @@ function setup() {
     createInteract()
     createWalls()
     console.log(pxlTracker)
+
 }
 
 /** Main Draw Function */
 function draw() {
     drawBg()
-    // Win, loss and Blocked areas
-    limitScreen()
     // Draw Functions
     drawPoint()
     drawDot()
     drawPlayer()
+    // "To move the square" string
+    drawGuide()
+    // Win, loss and Blocked areas
+    limitScreen()
 
 }
