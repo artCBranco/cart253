@@ -81,18 +81,22 @@ function keyPressed() {
     if (playerHistory.length > 5) {
         playerHistory.shift();
     }
-
     let current = { x: ad, y: ws }
     /** "Includes" function native to javascript. Compares the number
      * with an array and returns true/false */
-    let obstructionCheck = pxlTracker.includes(current, 0)
+    let obstructionCheck = pxlTracker.includes(current)
     console.log(obstructionCheck)
     /** If there IS an obstruction, return the
      *  player to the last position. */
-    if (obstructionCheck === true) {
+    if (pxlTracker.find(e => e.x === current.x && e.y === current.y)) {
+        // Usually the same result as above, but find returns the element itself
         ad = playerHistory[3].x;
         ws = playerHistory[3].y;
+        playerHistory.pop();
     }
+
+
+
 }
 
 

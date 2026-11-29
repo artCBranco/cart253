@@ -194,9 +194,27 @@ IF statement checking for obstruction still not working. Displays "False" consta
 
 BUG FOUND (Unrelated):
 
-Minor issue with the Array index. Player was returning to index 1 position, since it was assumed that new coordinates would go to index 0, but new coordinates are being pushed to the <i>end</i> of the array, on index 5. So the last position would be index 4.
+Minor issue with the Array index. Player was returning to index 1 position, since it was assumed that new coordinates would go to index 0, but new coordinates are being pushed to the *end* of the array, on index 5. So the last position would be index 4.
 
 NOTE: Through `console.log()` I can CLEARLY see that `pxlTracker[107] = {x:6,y:5}` and `playerHistory[5]={x:6,y:5}`, this is frustrating. Why isn't the code reading this?
+
+SOLUTION: Found *another* javascript function on a [sketchy stack overflow forum](https://stackoverflow.com/questions/8217419/how-to-determine-if-a-javascript-array-contains-an-object-with-an-attribute-that) that seems to be working, but weirdly.
+
+ISSUE: The collision is now working, but only once. If the player moves toward a wall, the player returns to the current position. IF the player clicks TWICE toward a wall, it goes through.
+
+BUG FOUND: IF function checks the player position against the obstruction, then returns the player to the last known position. But the last position in the array (after the second time you click) IS the same as the current one.
+EXAMPLE
+    `{x:2,y:0}`
+    `{x:3,y:0}`
+    WALL blocks the player,returns the player to:
+    `{x:2,y:0}`
+    WALL blocks the player,returns the player to:
+    `{x:3,y:0}`
+
+SOLUTION:
+Purged the obstructed coordinate from player history. code now FINALLY works as expected!!!
+
+> ![Happy Tears Gif](./assets/images/happy-tears.gif)
 
 ---
 
