@@ -8,7 +8,7 @@
 /** Canvas properties */
 const cnv = {
     /** Canvas Height */
-    h: 600,
+    h: 982,
     /** Canvas Ratio */
     r: 0.75,
     /** Canvas Width */
