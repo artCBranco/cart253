@@ -211,7 +211,8 @@ the larger projects and prototype.
    
   |CHALLENGE|Instructions :|City Skyline|
   |---------|-----------------------|-----------------------------------|
-  |[View Online](https://artcbranco.github.io/cart253/pr/w2/city-skyline)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/city-skyline)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+  |[View Online](https://artcbranco.github.io/cart253/pr/w2/city-skyline)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/city-skyline)|<sub>Teammate for the Challenge Project :  
+  [Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
   
   <img src="./assets/images/2-city-skyline.png" alt="Instructions Challenge - City Skyline" width="500"/>
   
