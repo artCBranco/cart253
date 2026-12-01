@@ -25,7 +25,7 @@ the larger projects and prototype.
 ### Final Project:
   - **Gameboy advanced**
   
-    [Download the Presentation PDF](https://artcbranco.github.io/cart253/pr/final/final_presentation.pdf)  
+    [Download the Presentation PDF](/assets/images/final_presentation.pdf)  
     
   <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/X2j05lODm4J3JoixSNmUt7/253_Presentation?node-id=1-2&viewport=416%2C92%2C0.23&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&embed-host=share" allowfullscreen></iframe>
   
