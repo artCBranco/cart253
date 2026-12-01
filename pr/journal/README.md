@@ -220,6 +220,4 @@ Purged the obstructed coordinate from player history. code now FINALLY works as 
 
 ## *Journal 12: Final #4 - Date:*
 
-
-
 <small>PS: Journal 8? Nunca nem vi.</small>

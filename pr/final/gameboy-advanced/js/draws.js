@@ -1,19 +1,14 @@
 /**
- * Draws the background gameboy used in Gameboy Advanced
+ * Gameboy Advanced > Draws
  * by Felipe Amorim Castelo Branco
  * 
- * All extensively documented
+ * Stores all functions and variables related to the main Draw function
  */
+
+
 // Text & Screen Visuals
 
 /** Draws the Game Control Guide */
-function drawGuide() {
-    fill(typo.ink)
-    text(typo.str[0], cnv.w * typo.guide.x, cnv.h * typo.guide.line1)
-    text(typo.str[1], cnv.w * typo.guide.x, cnv.h * typo.guide.line2)
-}
-
-
 
 /** Draws the Win Screen */
 function drawWin() {
@@ -28,13 +23,13 @@ function drawWin() {
     // Text Size
     textSize(map(cnv.w, offset, pxl.maxRes, offset, typo.size.h1))
     // Dialogues
-    text(typo.str[4], cnv.w * half, cnv.h * typo.line1)
-    text(typo.str[5], cnv.w * half, cnv.h * typo.line2)
+    text(typo.str[2], cnv.w * half, cnv.h * typo.line1)
+    text(typo.str[3], cnv.w * half, cnv.h * typo.line2)
     pop()
 
     //Smaller restart suggestion
     textSize(map(cnv.w, offset, pxl.maxRes, offset, typo.size.h3))
-    text(typo.str[3], cnv.w * half, cnv.h * half)
+    text(typo.str[1], cnv.w * half, cnv.h * half)
 }
 
 /** Draws the Loss Screen */
@@ -50,13 +45,13 @@ function drawLoss() {
     // Text Size
     textSize(map(cnv.w, offset, pxl.maxRes, offset, typo.size.h1))
     // Dialogues
-    text(typo.str[6], cnv.w * half, cnv.h * typo.line1)
-    text(typo.str[7], cnv.w * half, cnv.h * typo.line2)
+    text(typo.str[4], cnv.w * half, cnv.h * typo.line1)
+    text(typo.str[5], cnv.w * half, cnv.h * typo.line2)
     pop()
 
     // Smaller restart suggestion
     textSize(map(cnv.w, offset, pxl.maxRes, offset, typo.size.h3))
-    text(typo.str[3], cnv.w * half, cnv.h * half)
+    text(typo.str[1], cnv.w * half, cnv.h * half)
 }
 
 // Screen
@@ -70,6 +65,7 @@ function drawPoint() {
         square(cnv.w * (pointX + pxl.x * point.x), cnv.h * (pointY + pxl.y * point.y), cnv.h * pxl.y, offQuart)
     }
 }
+
 /** Draws the pixels of any interacteables */
 function drawDot() {
     fill(typo.ink)
@@ -174,7 +170,7 @@ function drawBtnBack(x, y, size) {
 
     //"Restart" string above button
     textSize(map(cnv.h, offset, pxl.maxRes, offset, typo.size.h4))
-    text(typo.str[2], cnv.w * typeWidth, cnv.h * 0.825)
+    text(typo.str[0], cnv.w * typeWidth, cnv.h * 0.825)
     pop()
 
     fill(palette.shdw)

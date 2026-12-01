@@ -6,16 +6,14 @@ by Felipe Amorim Castelo Branco
 
 ## Description
 
-The ultimate gameboy. Play through infinite random mazes.
+The ultimate gameboy. A perfect sandbox for creating any top-view game.
 Gameboy Screen Resolution: 25x25
-
-
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/X2j05lODm4J3JoixSNmUt7/253_Presentation?node-id=1-2&viewport=416%2C92%2C0.23&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&embed-host=share" allowfullscreen></iframe>
-
 
 ## Screenshot(s)
 
 > ![Final Prototype - Gameboy Advanced](/assets/images/final-gameboy-advanced.gif)
+
+[Download the Presentation PDF](/assets/images/final_presentation.pdf)
 
 ## Attribution
 

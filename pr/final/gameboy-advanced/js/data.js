@@ -1,8 +1,8 @@
 /**
- * Variables used in Gameboy Advanced
+ * Gameboy Advanced > Data
  * by Felipe Amorim Castelo Branco
  * 
- * All extensively documented
+ * Stores all variables and magic numbers used throughout the project
  */
 
 /** Canvas properties */
@@ -21,7 +21,7 @@ cnv.w = cnv.h * cnv.r;
 /** Anything related to Typography */
 const typo = {
     /** Array with ALL the text strings */
-    str: ["To move the square:", "[ W ] [ A ] [ S ] [ D ]", "restart [R]", "Press [R] to restart", "Congratulations,", "you won!", "Oh no!", "You lost..."],
+    str: ["restart [R]", "Press [R] to restart", "Congratulations,", "you won!", "Oh no!", "You lost..."],
 
     /** Font */
     type: 'Handjet',

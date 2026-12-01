@@ -1,3 +1,10 @@
+/**
+ * Gameboy Advanced > Player
+ * by Felipe Amorim Castelo Branco
+ * 
+ * Stores all functions and variables related to the player
+ */
+
 /** Stores the player's last positions*/
 let playerHistory = [];
 
@@ -29,16 +36,13 @@ function drawPlayer() {
     square(cnv.w * (pos.x), cnv.h * (pos.y), cnv.w * pxl.y, offQuart)
 }
 
-
 /** The function containing Game Controls. */
 function keyPressed() {
-    console.log(playerHistory)
+
     // Gameboy Button Color Change
     prs = 0;
     // Total Amount of Moves
     keyCount += 1;
-
-
 
     /** Game Controls
     * ws = changes the vertical position

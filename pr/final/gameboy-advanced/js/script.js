@@ -2,7 +2,7 @@
  * Gameboy Advanced
  * by Felipe Amorim Castelo Branco
  * 
- * The ultimate gameboy. Play through infinite random mazes.
+ * The ultimate gameboy. A perfect sandbox for creating any top-view game.
  * Gameboy Screen Resolution: 25x25
  */
 
@@ -10,10 +10,8 @@
 
 /** Setup Function */
 function setup() {
-
     //Canvas
     createCanvas(cnv.w, cnv.h);
-
 
     // Text Variable defined above. Also maps a max text-size according to the screen resolution
     textFont(typo.type, map(cnv.h, offset, pxl.maxRes, offset, typo.size.h2));
@@ -28,17 +26,17 @@ function setup() {
     createFrontier()
     createInteract()
     createWalls()
-    console.log(pxlTracker)
-
 }
 
 /** Main Draw Function */
 function draw() {
     drawBg()
+
     // Draw Functions
     drawPoint()
     drawDot()
     drawPlayer()
+
     // Win, loss and Blocked areas
     limitScreen()
 

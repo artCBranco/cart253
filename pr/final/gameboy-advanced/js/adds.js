@@ -1,3 +1,11 @@
+/**
+ * Gameboy Advanced > Adds
+ * by Felipe Amorim Castelo Branco
+ * 
+ * Stores all functions and variables related to the pixels 
+ * and objects that appear on-screen
+ */
+
 /** Array that tracks the position of all black pixels in the screen */
 let pxlTracker = [];
 let interactTracker = [];
