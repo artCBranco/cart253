@@ -2,7 +2,9 @@
 
 Code by Pippin Barr. Challenge by Felipe Amorim Castelo Branco, Felipe S. Paiva and Konstantinos Christodoulakis
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w5/do-not-move)
+|CHALLENGE|Events :|The Only Move Is Not To Play|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w5/do-not-move)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/do-not-move)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 ## Description
 
@@ -10,7 +12,7 @@ A game where your score increases so long as you do nothing.
 
 ## Screenshot(s)
 
-> ![Events Challenge - The Only Move Is Not To Play](/assets/5-donotmove.gif)
+<img src="../assets/images/5-donotmove.gif" alt="Events Challenge - The Only Move Is Not To Play" width="500"/>
 
 ## Attribution
 

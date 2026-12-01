@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://artcbranco.github.io/cart253/pr/w1/hello-world/)
+|CHALLENGE|Hello World :|Pyramid Drawing|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w1/hello-world)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 ## Description
 The **Hello World** challenge is a simple 2D illustration made completely by a code template offered by Pippin Bar. 
@@ -13,7 +15,7 @@ The project is meant to explore what a GitHub repository is, what code looks lik
 
 ## Screenshot(s)
 
-> ![Hello World Challenge](/assets/images/1-hello-world.png)
+<img src="../assets/images/1-hello-world.png" alt="Hello World Challenge - Pyramid Drawing" width="500"/>
 
 ## Attribution
 

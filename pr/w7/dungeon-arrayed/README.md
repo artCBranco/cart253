@@ -1,8 +1,10 @@
-# Dungeon
+# Dungeon Arrayed
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w7/dungeon-arrayed)
+|PROTOTYPE|Arrays :|Dungeon Arrayed|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w7/dungeon-arrayed)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/dungeon-arrayed)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ You awaken in a cold dungeon cell, what do you do? This project made in P5.js ex
 
 ## Screenshot(s)
 
-> ![Array Prototype - Dungeon Advanced](/assets/images/7-dungeon-arrayed.gif)
+<img src="../assets/images/4-dungeon.gif" alt="Arrays Prototype - Dungeon Arrayed" width="500"/>
 
 ## Attribution
 

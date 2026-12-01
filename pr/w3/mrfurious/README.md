@@ -2,16 +2,18 @@
 
 by Felipe A. Castelo Branco and Felipe S. Paiva
 
-[View this project online](https://artcbranco.github.io/cart253/pr/w3/mrfurious)
+|CHALLENGE|Variables :|Mr. Furious|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w3/mrfurious)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/mrfurious)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 ## Description
 
-This project creates Mr Red using variables
+This project creates Mr. Red using variables.
 
 ## Screenshot(s)
 
-> ![Hello World Challenge](/assets/images/3-mrFurious.png)
-
+ <img src="../assets/images/3-mrFurious.gif" alt="Variables Challenge - Mr. Furious" width="500"/>
+ 
 ## Attribution
 
 This project uses [p5.js](https://p5js.org).

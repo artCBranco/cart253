@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w5/counter)
+|PROTOTYPE|Events :|Click Counter|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w5/counter)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/counter)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ A simple Click Counter using event listener. Click to raise the counter, Rightcl
 
 ## Screenshot(s)
 
-> ![Events Prototype - Click Counter](/assets/images/5-counter.png)
+<img src="../assets/images/5-counter.png" alt="Events Prototype -  Click Counter" width="500"/>
 
 ## Attribution
 

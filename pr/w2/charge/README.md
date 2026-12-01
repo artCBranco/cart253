@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://artcbranco.github.io/cart253/pr/w2/charge)
+|PROTOTYPE|Instructions :|Charge|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w2/charge)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/charge)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,8 +12,7 @@ This is a vector/code art for the prototype of week 2 "instructions". It display
 
 ## Screenshot
 
-> ![Instructions Prototype - Charge](/assets/images/2-charge.gif)
-
+<img src="../assets/images/2-charge.gif" alt="Instructions Prototype - Charge" width="500"/>
 
 ## Attribution
 

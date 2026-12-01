@@ -2,7 +2,9 @@
 
 Code by Pippin Barr. Challenge by Felipe Amorim Castelo Branco, Konstantinos Christodoulakis and Felipe S. Paiva
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w7/boingo)
+|CHALLENGE|Loops :|Lines|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w8/lines)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w8/lines)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 ## Description
 
@@ -10,7 +12,7 @@ Code by Pippin Barr. Challenge by Felipe Amorim Castelo Branco, Konstantinos Chr
 
 ## Screenshot(s)
 
-> ![Loops Challenge - Lines](/assets/images/8-lines.png)
+<img src="../assets/images/8-lines.png" alt="Loops Challenge - Lines" width="500"/>
 
 ## Attribution
 

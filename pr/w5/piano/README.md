@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w5/piano)
+|PROTOTYPE|Events :|Pianinho|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w5/piano)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/piano)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ This program lets the user play a simple piano.
 
 ## Screenshot(s)
 
-> ![Events Prototype - Pianinho](/assets/images/5-piano.gif)
+  <img src="../assets/images/5-piano.gif" alt="Events Prototype - Pianinho" width="500"/>
 
 ## Attribution
 

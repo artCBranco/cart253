@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://artcbranco.github.io/cart253/pr/w2/emojinaut)
+|PROTOTYPE|Instructions :|The Emojinaut|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w2/emojinaut)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/emojinaut)|Video / Screenshot of this project:
 
 ## Description
 
@@ -11,7 +13,7 @@ This is a vector/code art for the prototype of week 2 "instructions". This is an
 
 ## Screenshot(s)
 
-> ![Instructions Prototype - Emojinaut](/assets/images/2-emojinaut.png)
+<img src="../assets/images/2-emojinaut.png" alt="Instructions Prototype - The Emojinaut" width="500"/>
 
 ## Attribution
 

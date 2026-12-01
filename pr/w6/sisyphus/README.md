@@ -2,7 +2,9 @@
 
 Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w6/sisyphus)
+|PROTOTYPE|Functions :|Unending Task|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w6/sisyphus)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w6/sisyphus)|Video / Screenshot of this project:
 
 ## Description
 
@@ -12,7 +14,7 @@ Help Sisyphus take the stone to the top. Press spacebar to climb!
 
 ## Screenshot(s)
 
-> ![Functions Prototype - Unending Task](/assets/images/6-sisyphus.gif)
+  <img src="../assets/images/6-sisyphus.gif" alt="Functions Prototype - Unending Task" width="500"/>
 
 ## Attribution
 

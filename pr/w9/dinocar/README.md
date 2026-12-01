@@ -2,17 +2,17 @@
 
 Code by Pippin Barr. Challenge by Felipe Amorim Castelo Branco, Konstantinos Christodoulakis and Felipe S. Paiva
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w9/dinocar)
+|CHALLENGE|Data :|Terrible Car Name|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w9/dinocar)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w9/dinocar)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 ## Description
 
 A program to generate new car model names using dinosaurs.
- * 
- * 
 
 ## Screenshot(s)
 
-> ![Loops Challenge - Lines](/assets/images/9-dinocar.gif)
+<img src="../assets/images/9-dinocar.gif" alt="Data Challenge - Terrible Car Name" width="500"/>
 
 ## Attribution
 

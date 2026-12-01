@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w4/toggle)
+|PROTOTYPE|Conditionals :|Toggle It|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w4/toggle)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/toggle)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ Switch between a dark and a light mode by clicking the button.
 
 ## Screenshot(s)
 
-> ![Conditionals Challenge - Toggle](/assets/images/4-toggle.gif)
+<img src="../assets/images/4-toggle.gif" alt="Conditionals Prototype - Toggle It" width="500"/>
 
 ## Attribution
 

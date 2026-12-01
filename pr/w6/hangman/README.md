@@ -2,7 +2,9 @@
 
 Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w6/hangman)
+|PROTOTYPE|Functions :|Hangman's Final Word|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w6/hangman)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w6/hangman)|Video / Screenshot of this project:
 
 ## Description
 
@@ -12,7 +14,7 @@ A simple game with Hangman with only one answer. Press the letters on the keyboa
 
 ## Screenshot(s)
 
-> ![Functions Prototype - Hangman's Final Word](/assets/images/6-hangman.gif)
+<img src="../assets/images/6-hangman.gif" alt="Functions Prototype - Hangman's Final Word" width="500"/>
 
 ## Attribution
 

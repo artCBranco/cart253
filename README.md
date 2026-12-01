@@ -33,7 +33,7 @@ the larger projects and prototype.
   |[View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)|[Download the Presentation PDF](/assets/images/final_presentation.pdf)
   |Past Versions:</br>[Unadvanced](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)|</br>[Average](https://artcbranco.github.io/cart253/pr/w6/gameboy-average)|</br>[Acceptable](https://artcbranco.github.io/cart253/pr/w7/gameboy-acceptable)
 
-  <img src="./assets/images/final-gameboy-advanced.gif" alt="Final Prototype - Gameboy Advanced" width="500"/>
+  <img src="../assets/images/final-gameboy-advanced.gif" alt="Final Prototype - Gameboy Advanced" width="500"/>
 
 ---
 
@@ -63,9 +63,9 @@ the larger projects and prototype.
   |---------|-----------------------|-----------------------------------|
   |[View Online](https://artcbranco.github.io/cart253/pr/w7/boingo)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/boingo)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
-
-
   <img src="./assets/images/7-boingo.gif" alt="Arrays Challenge - Boingo" width="500"/>
+  
+  
    
   |PROTOTYPE|Arrays :|Gameboy Acceptable|
   |---------|-----------------------|-----------------------------------|
@@ -93,9 +93,9 @@ the larger projects and prototype.
   |---------|-----------------------|-----------------------------------|
   |[View Online](https://artcbranco.github.io/cart253/pr/w7/bounce)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/bounce)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
-
-
   <img src="./assets/images/6-bounce.gif" alt="Functions Challenge - Bouncy Ball Ball Bonanza" width="500"/>
+  
+  
   
   |PROTOTYPE|Arrays :|Gameboy Average|
   |---------|-----------------------|-----------------------------------|
@@ -123,9 +123,9 @@ the larger projects and prototype.
   |---------|-----------------------|-----------------------------------|
   |[View Online](https://artcbranco.github.io/cart253/pr/w5/do-not-move)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/do-not-move)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
-
-
   <img src="./assets/images/5-donotmove.gif" alt="Events Challenge - The Only Move Is Not To Play" width="500"/>
+  
+  
   
   |PROTOTYPE|Events :|Pianinho|
   |---------|-----------------------|-----------------------------------|

@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w4/dungeon)
+|PROTOTYPE|Conditionals :|Dungeon|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w4/dungeon)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/dungeon)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ You awaken in a cold dungeon cell, what do you do? This project made in P5.js ex
 
 ## Screenshot(s)
 
-> ![Conditionals Prototype - Dungeon](/assets/images/4-dungeon.gif)
+<img src="../assets/images/4-dungeon.gif" alt="Conditionals Prototype - Dungeon" width="500"/>
 
 ## Attribution
 

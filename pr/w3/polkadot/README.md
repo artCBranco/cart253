@@ -2,7 +2,9 @@
 
 By Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w3/polkadot)
+|PROTOTYPE|Variables :|Polka Dot Abstract|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w3/polkadot)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/polkadot)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ A simple drawing board that varies the shape of the brush randomly and the color
 
 ## Screenshot(s)
 
-> ![Variables Prototype - Polka Dot Abstract](/assets/images/3-polkadot.png)
+<img src="../assets/images/3-polkadot.png" alt="Variables Prototype - Polka Dot Abstract" width="500"/>
 
 ## Attribution
 

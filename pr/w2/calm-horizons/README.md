@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://artcbranco.github.io/cart253/pr/w2/calm-horizons)
+|PROTOTYPE|Instructions :|Calm Horizons|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w2/calm-horizons)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/calm-horizons)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ This is a vector/code art for the instructions prototype of week 2 "instructions
 
 ## Screenshot
 
-> ![Instructions Prototype - Calm Horizons](/assets/images/2-calm-horizons.png)
+<img src="../assets/images/2-calm-horizons.png" alt="Instructions Prototype - Calm Horizons" width="500"/>
 
 ## Attribution
 

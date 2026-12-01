@@ -2,14 +2,17 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w7/bubbles)
+|PROTOTYPE|Arrays :|Shower Thoughts|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w7/bubbles)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/bubbles)|Video / Screenshot of this project:
 
 ## Description
 
 Click to make bubbles!
+
 ## Screenshot(s)
 
-> ![Arrays Prototype - Bubbles](/assets/images/7-bubbles.gif)
+<img src="../assets/images/7-bubbles.gif" alt="Arrays Prototype - Shower Thoughts" width="500"/>
 
 ## Attribution
 

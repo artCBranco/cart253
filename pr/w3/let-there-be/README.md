@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://artcbranco.github.io/cart253/pr/w3/let-there-be/)
+|PROTOTYPE|Variables :|Let there be... Night!|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w3/let-there-be)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/let-there-be)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ This is a coded art for the prototype of week 3 "variables". It shows the sun se
 
 ## Screenshot(s)
 
-> ![Variables Prototype - Let There be Night!](./assets/images/3-lettherebe.gif)
+ <img src="../assets/images/3-lettherebe.gif" alt="Variables Prototype - Let there be... Night!" width="500"/>
 
 ## Attribution
 

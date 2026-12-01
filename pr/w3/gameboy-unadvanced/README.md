@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w3/gameboy-unadvanced)
+|PROTOTYPE|Variables :|Gameboy Unadvanced|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/gameboy-unadvanced)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ A simple moving square controlled by the WASD keys. Press SPACEBAR to jump.
 
 ## Screenshot(s)
 
-> ![Variables Prototype - Gameboy Unadvanced](/assets/images/3-gameboy-unadvanced.gif)
+<img src="../assets/images/3-gameboy-unadvanced.gif" alt="Variables Prototype - Gameboy Unadvanced" width="500"/>
 
 ## Attribution
 

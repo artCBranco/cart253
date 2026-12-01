@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w7/gameboy-acceptable)
+|PROTOTYPE|Arrays :|Gameboy Acceptable|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w7/gameboy-acceptable)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/gameboy-acceptable)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ In improved version of the last project. A minigame where a square is controlled
 
 ## Screenshot(s)
 
-> ![Arrays Prototype - Gameboy Acceptable](/assets/images/6-gameboy-average.png)
+<img src="../assets/images/6-gameboy-average.png" alt="Arrays Prototype - Gameboy Acceptable" width="500"/>
 
 ## Attribution
 

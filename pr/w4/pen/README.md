@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w4/pen)
+|PROTOTYPE|Conditionals :|Calligraphy|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w4/pen)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/pen)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ This program lets the user draw with the mouse. Pressing SPACEBAR will erase the
 
 ## Screenshot(s)
 
-> ![Conditionals Prototype - Pen Drawing](/assets/images/4-pen.png)
+<img src="../assets/images/4-pen.png" alt="Conditionals Prototype - Calligraphy" width="500"/>
 
 ## Attribution
 

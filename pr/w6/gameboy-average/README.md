@@ -2,15 +2,17 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w6/gameboy-average)
-
+|PROTOTYPE|Arrays :|Gameboy Average|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w6/gameboy-average)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w6/gameboy-average)|Video / Screenshot of this project:
+  
 ## Description
 
 In improved version of the last project. A minigame where a square is controlled by the WASD keys. Press SPACEBAR to jump.
 
 ## Screenshot(s)
 
-> ![Functions Prototype - Gameboy Average](/assets/images/6-gameboy-average.png)
+<img src="../assets/images/6-gameboy-average.png" alt="Functions Prototype - Gameboy Average" width="500"/>
 
 ## Attribution
 

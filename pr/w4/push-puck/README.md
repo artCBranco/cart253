@@ -2,7 +2,9 @@
 
 Felipe Amorim & Felipe Paiva
 
-[View this project online](https://github.com/artCBranco/cart253/pr/w4/push-puck)
+|CHALLENGE|Conditionals :|Push a Puck|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w4/push-puck)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/push-puck)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 ## Description
 
@@ -10,7 +12,7 @@ In this project, whe made it so the puck is pushed through the mouse and has to 
 
 ## Screenshot(s)
 
-> ![Conditionals Challenge - Push Puck](/assets/images/4-pushpuck.gif)
+<img src="../assets/images/4-pushpuck.gif" alt="Conditionals Challenge - Push a Puck" width="500"/>
 
 ## Attribution
 

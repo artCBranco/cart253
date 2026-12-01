@@ -2,7 +2,9 @@
 
 by Felipe Amorim Castelo Branco
 
-[View this project online](https://github.com/artCBranco/cart253/tree/main/pr/w5/flappy)
+|PROTOTYPE|Events :|Flappy Bird|
+|---------|-----------------------|-----------------------------------|
+|[View Online](https://artcbranco.github.io/cart253/pr/w5/flappy)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/flappy)|Video / Screenshot of this project:
 
 ## Description
 
@@ -10,7 +12,7 @@ In this game, users control a little flying bird. By pressing any key, they keep
 
 ## Screenshot(s)
 
-> ![Events Prototype - Flappy Bird](/assets/images/5-flappy.gif)
+<img src="../assets/images/5-flappy.gif" alt="Events Prototype - Flappy Bird" width="500"/>
 
 ## Attribution
 
