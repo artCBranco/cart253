@@ -1,7 +1,7 @@
 
 # CART-253
 
-> ![Artcbranco Logo Banner](./assets/images/banner.png)
+<img src="./assets/images/banner.png" alt="Artcbranco Logo Banner" width="100%">
 
 ## Felipe A. C. Branco's Repository
 
@@ -19,331 +19,231 @@ throughout the twelve weeks of classes, as well as
 the larger projects and prototype.
 
 ---
-## Contents
 
-### Final Project:
-  - **Gameboy advanced**
-    
-    [View Online](https://artcbranco.github.io/cart253/pr/final/gameboy-advanced)
-       
-    > ![Final Prototype - Gameboy Advanced](/assets/images/final-gameboy-advanced.gif)
-       
-    [Download the Presentation PDF](/assets/images/final_presentation.pdf)
-    
-    [View Code](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)
+## Contents
 
 ### Reflexive Journal
 
-[Read the journal here](https://artcbranco.github.io/cart253/pr/journal)
+  [Read the journal here](https://artcbranco.github.io/cart253/pr/journal)
+
+### Final Project:
+   
+  |PROTOTYPE|Final :| Gameboy Advanced|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)|[Download the Presentation PDF](/assets/images/final_presentation.pdf)
+  |Past Versions:</br>[Unadvanced](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)|</br>[Average](https://artcbranco.github.io/cart253/pr/w6/gameboy-average)|</br>[Acceptable](https://artcbranco.github.io/cart253/pr/w7/gameboy-acceptable)
+
+  <img src="./assets/images/final-gameboy-advanced.gif" alt="Final Prototype - Gameboy Advanced" width="500"/>
 
 ---
 
-### Challenges:
+### Week 9: Data
 
-- **Hello World**
+  |CHALLENGE|Data :|Terrible Car Name|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w9/dinocar)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w9/dinocar)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+
+  <img src="./assets/images/9-dinocar.gif" alt="Data Challenge - Terrible Car Name" width="500"/>
    
-   [View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)
-  
-   <img src="./assets/images/1-hello-world.png" alt="Hello World Challenge" width="400"/>
+---
+
+### Week 8: Loops
    
-   <sub>Teammate for the Hello World Project: [Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+  |CHALLENGE|Loops :|Lines|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w8/lines)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w8/lines)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+
+  <img src="./assets/images/8-lines.png" alt="Loops Challenge - Lines" width="500"/>
    
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w1/hello-world)
+---   
 
-- **Instructions - City Skyline**
-
-   [View Online](https://artcbranco.github.io/cart253/pr/w2/city-skyline)
-
-   <img src="./assets/images/2-city-skyline.png" alt="Instructions Challenge - City Skyline" width="400"/>
-
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w2/city-skyline)
-
-   <sub>Teammate for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+### Week 7: Arrays
+   
+  |CHALLENGE|Arrays :|Boingo|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w7/boingo)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/boingo)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 
-- **Variables - Mr. Furious**
 
-   [View Online](https://artcbranco.github.io/cart253/pr/w3/mrfurious) 
+  <img src="./assets/images/7-boingo.gif" alt="Arrays Challenge - Boingo" width="500"/>
+   
+  |PROTOTYPE|Arrays :|Gameboy Acceptable|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w7/gameboy-acceptable)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/gameboy-acceptable)|Video / Screenshot of this project:
 
-   > ![Variables Challenge - Mr. Furious](/assets/images/3-mrFurious.gif)
+  <img src="./assets/images/6-gameboy-average.png" alt="Arrays Prototype - Gameboy Acceptable" width="500"/>
+   
+  |PROTOTYPE|Arrays :|Dungeon Arrayed|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w7/dungeon-arrayed)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/dungeon-arrayed)|Video / Screenshot of this project:
 
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w3/mrfurious)  
+  <img src="./assets/images/4-dungeon.gif" alt="Arrays Prototype - Dungeon Arrayed" width="500"/>
+   
+  |PROTOTYPE|Arrays :|Shower Thoughts|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w7/bubbles)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/bubbles)|Video / Screenshot of this project:
 
-   <sub>Teammate for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/)</sub> 
+  <img src="./assets/images/7-bubbles.gif" alt="Arrays Prototype - Shower Thoughts" width="500"/>
+   
+---
 
-
-- **Conditionals - Push a Puck**
-
-   [View Online](https://artcbranco.github.io/cart253/pr/w4/push-puck) 
-
-   > ![Conditionals Challenge - Push a Puck](/assets/images/4-pushpuck.gif)
-
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w4/push-puck)  
-
-   <sub>Teammate for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/)</sub> 
-
-
-- **Events - The Only Move Is Not To Play**
-
-   [View Online](https://artcbranco.github.io/cart253/pr/w5/do-not-move) 
-
-   > ![Events Challenge - The Only Move Is Not To Play](/assets/images/5-donotmove.gif)
-
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w5/do-not-move)  
-
-   <sub>
-   Teammates for the Events Project: [Felipe S. Paiva](https://feguri.github.io/cart253/) and [Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)
-   </sub> 
+### Week 6: Functions
+   
+  |CHALLENGE|Functions :|Bouncy Ball Ball Bonanza|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w7/bounce)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w7/bounce)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
 
-- **Functions - Bouncy Ball Ball Bonanza**
 
-   [View Online](https://artcbranco.github.io/cart253/pr/w6/bounce) 
+  <img src="./assets/images/6-bounce.gif" alt="Functions Challenge - Bouncy Ball Ball Bonanza" width="500"/>
+  
+  |PROTOTYPE|Arrays :|Gameboy Average|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w6/gameboy-average)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w6/gameboy-average)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/6-gameboy-average.png" alt="Functions Prototype - Gameboy Average" width="500"/>
+  
+  |PROTOTYPE|Functions :|Hangman's Final Word|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w6/hangman)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w6/hangman)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/6-hangman.gif" alt="Functions Prototype - Hangman's Final Word" width="500"/>
+  
+  |PROTOTYPE|Functions :|Unending Task|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w6/sisyphus)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w6/sisyphus)|Video / Screenshot of this project:
 
-   > ![Functions Challenge - Bouncy Ball Ball Bonanza](/assets/images/6-bounce.png)
+  <img src="./assets/images/6-sisyphus.gif" alt="Functions Prototype - Unending Task" width="500"/>
+  
+---
 
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w6/bounce)  
+### Week 5: Events
+   
+  |CHALLENGE|Events :|The Only Move Is Not To Play|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w5/do-not-move)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/do-not-move)|<sub>Teammate for the Challenge Project :</br>[Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
 
-   <sub>
-   Teammates for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/) and [Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)
-   </sub> 
+
+
+  <img src="./assets/images/5-donotmove.gif" alt="Events Challenge - The Only Move Is Not To Play" width="500"/>
+  
+  |PROTOTYPE|Events :|Pianinho|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w5/piano)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/piano)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/5-piano.gif" alt="Events Prototype - Pianinho" width="500"/>
+  
+  |PROTOTYPE|Events :|Click Counter|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w5/counter)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/counter)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/5-counter.png" alt="Events Prototype -  Click Counter" width="500"/>
+  
+  |PROTOTYPE|Events :|Flappy Bird|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w5/flappy)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w5/flappy)|Video / Screenshot of this project:
+
+  <img src="./assets/images/5-flappy.gif" alt="Events Prototype - Flappy Bird" width="500"/>
+  
+---
+
+### Week 4: Conditionals
+   
+  |CHALLENGE|Conditionals :|Push a Puck|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w4/push-puck)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/push-puck)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+
+  <img src="./assets/images/4-pushpuck.gif" alt="Conditionals Challenge - Push a Puck" width="500"/>
   
   
-- **Arrays - Boingo**
   
-   [View Online](https://artcbranco.github.io/cart253/pr/w7/boingo) 
+  |PROTOTYPE|Conditionals :|Calligraphy|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w4/pen)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/pen)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/4-pen.png" alt="Conditionals Prototype - Calligraphy" width="500"/>
+  
+  |PROTOTYPE|Conditionals :|Dungeon|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w4/dungeon)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/dungeon)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/4-dungeon.gif" alt="Conditionals Prototype - Dungeon" width="500"/>
+  
+  |PROTOTYPE|Conditionals :|Toggle It|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w4/toggle)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w4/toggle)|Video / Screenshot of this project:
 
-   > ![Arrays Challenge - Bouncy Ball Ball Bonanza](/assets/images/7-boingo.gif)
+  <img src="./assets/images/4-toggle.gif" alt="Conditionals Prototype - Toggle It" width="500"/>
+  
+---
 
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w7/boingo)  
-
-   <sub>
-   Teammates for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/) and [Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)
-   </sub>
+### Week 3: Variables
+   
+  |CHALLENGE|Variables :|Mr. Furious|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w3/mrfurious)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/mrfurious)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+  
+  <img src="./assets/images/3-mrFurious.gif" alt="Variables Challenge - Mr. Furious" width="500"/>
   
   
-  - **Loops - Lines**
+  
+  |PROTOTYPE|Variables :|Gameboy Unadvanced|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/gameboy-unadvanced)|Video / Screenshot of this project:
 
-   [View Online](https://artcbranco.github.io/cart253/pr/w8/lines) 
+  <img src="./assets/images/3-gameboy-unadvanced.gif" alt="Variables Prototype - Gameboy Unadvanced" width="500"/>
+  
+  |PROTOTYPE|Variables :|Let there be... Night!|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w3/let-there-be)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/let-there-be)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/3-lettherebe.gif" alt="Variables Prototype - Let there be... Night!" width="500"/>
+  
+  |PROTOTYPE|Variables :|Polka Dot Abstract|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w3/polkadot)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/polkadot)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/3-polkadot.png" alt="Variables Prototype - Polka Dot Abstract" width="500"/>
 
-   > ![Arrays Challenge - Bouncy Ball Ball Bonanza](/assets/images/8-lines.png)
+---
 
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w8/lines)  
-
-   <sub>
-   Teammates for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/) and [Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)
-   </sub> 
+### Week 2: Instructions
+   
+  |CHALLENGE|Instructions :|City Skyline|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w2/city-skyline)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/city-skyline)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+  
+  <img src="./assets/images/2-city-skyline.png" alt="Instructions Challenge - City Skyline" width="500"/>
   
   
-  - **Data - Terrible Car Name**
-
-   [View Online](https://artcbranco.github.io/cart253/pr/w9/dinocar) 
-
-   > ![Data Challenge - Terrible Car Name](/assets/images/9-dinocar.gif)
-
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w9/dinocar)  
-
-   <sub>
-   Teammates for the Instructions Project: [Felipe S. Paiva](https://feguri.github.io/cart253/) and [Konstantinos Christodoulakis](https://sillysalmon33.github.io/cart253/)
-   </sub> 
-       
-       
-       
-       
-### Prototypes:
-
-- **Instructions**
-     
-    - **The Emojinaut**
-    
-      [View Online](https://artcbranco.github.io/cart253/pr/w2/emojinaut)
-    
-      > ![Instructions Prototype - The Emojinaut](/assets/images/2-emojinaut.png)
-    
-      [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w2/emojinaut)
-     
-     
-     
-    - **Calm Horizons**
-    
-      [View Online](https://artcbranco.github.io/cart253/pr/w2/calm-horizons)
-    
-      > ![Instructions Prototype - Calm Horizons](/assets/images/2-calm-horizons.png)
-       
-      [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w2/calm-horizons)
-     
-     
-     
-     
-    - **Charge**
-    
-      [View Online](https://artcbranco.github.io/cart253/pr/w2/charge)
-    
-      > ![Instructions Prototype - Charge](/assets/images/2-charge.gif)
-     
-      [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w2/charge)
   
+  |PROTOTYPE|Instructions :|The Emojinaut|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w2/emojinaut)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/emojinaut)|Video / Screenshot of this project:
 
+  <img src="./assets/images/2-emojinaut.png" alt="Instructions Prototype - The Emojinaut" width="500"/>
+  
+  |PROTOTYPE|Instructions :|Calm Horizons|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w2/calm-horizons)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/calm-horizons)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/2-calm-horizons.png" alt="Instructions Prototype - Calm Horizons" width="500"/>
+  
+  |PROTOTYPE|Instructions :|Charge|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w2/charge)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w2/charge)|Video / Screenshot of this project:
+  
+  <img src="./assets/images/2-charge.gif" alt="Instructions Prototype - Charge" width="500"/>
+  
+---
 
-- **Variables**
-
-   - **Let there be... Night!**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w3/let-there-be)
-       
-     > ![Variables Prototype - Let there be... Night!](/assets/images/3-lettherebe.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w3/let-there-be)
-     
-     
-     
-   - **Polka Dot Abstract**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w3/polkadot)
-       
-     > ![Variables Prototype - Polka Dot Abstract](/assets/images/3-polkadot.png)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w3/polkadot)
-       
-       
-       
-   - **Gameboy Unadvanced**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)
-       
-     > ![Variables Prototype - Gameboy Unadvanced](/assets/images/3-gameboy.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w3/gameboy-unadvanced)
-     
-     
-        
-- **Conditionals**
-
-   - **Dungeon**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w4/dungeon)
-       
-     > ![Conditionals Prototype - Dungeon](/assets/images/4-dungeon.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w4/dungeon)
-     
-     
-     
-     
-   - **Calligraphy**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w4/pen)
-       
-     > ![Conditionals Prototype - Calligraphy](/assets/images/4-pen.png)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w4/pen)
-       
-       
-       
-       
-   - **Toggle It**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w4/toggle)
-       
-     > ![Conditionals Prototype - Toggle It](/assets/images/4-toggle.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w4/toggle)
-     
-     
-     
-- **Events**
-
-   - **Pianinho**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w5/piano)
-       
-     > ![Events Prototype - Pianinho](/assets/images/5-piano.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w5/piano)
-    
-     
-          
-   - **Click Counter**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w5/counter)
-       
-     > ![Events Prototype - Click Counter](/assets/images/5-counter.png)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w5/counter)
-       
-       
-       
-   - **Flappy Bird**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w5/flappy)
-       
-     > ![Events Prototype - Flappy Bird](/assets/images/5-flappy.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w5/flappy)
-     
-     
-     
-- **Functions**
-
-    - **Gameboy Average**
-     
-       [View Online](https://artcbranco.github.io/cart253/pr/w6/gameboy-average)
-       
-       > ![Functions Prototype - Gameboy Average](/assets/images/6-gameboy-average.png)
-       
-       [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w6/gameboy-average)
-     
-     
-     
-    - **Hangman's Final Word**
-     
-       [View Online](https://artcbranco.github.io/cart253/pr/w6/hangman)
-       
-       > ![Functions Prototype - Hangman's Final Word ](/assets/images/6-hangman.gif)
-       
-       [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w6/hangman)
-     
-     
-     
-    - **Unending Task**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w6/sisyphus)
-       
-     > ![Functions Prototype - Unending Task](/assets/images/6-sisyphus.gif)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w6/sisyphus)
-     
-     
-- **Arrays**
-
-    - **Dungeon Arrayed**
-     
-       [View Online](https://artcbranco.github.io/cart253/pr/w7/dungeon-arrayed)
-       
-       > ![Arrays Prototype - Gameboy Average](/assets/images/4-dungeon.gif)
-       
-       [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w7/dungeon-arrayed)
-     
-     
-     
-    - **Shower Thoughts**
-     
-       [View Online](https://artcbranco.github.io/cart253/pr/w7/bubbles)
-       
-       > ![Arrays Prototype - Shower Thoughts ](/assets/images/7-bubbles.gif)
-       
-       [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w7/bubbles)
-     
-     
-     
-    - **Gameboy Acceptable**
-     
-     [View Online](https://artcbranco.github.io/cart253/pr/w7/gameboy-acceptable)
-       
-     > ![Arrays Prototype - Gameboy Acceptable](/assets/images/6-gameboy-average.png)
-       
-     [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w7/gameboy-acceptable)
-
+### Week 1: Hello World 
+   
+  |CHALLENGE|Hello World :|Pyramid Drawing|
+  |---------|-----------------------|-----------------------------------|
+  |[View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w1/hello-world)|<sub>Teammate for the Challenge Project :</br>[Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
+  
+  <img src="./assets/images/1-hello-world.png" alt="Hello World Challenge - Pyramid Drawing" width="500"/>
 
 ---
 
@@ -365,4 +265,4 @@ desire to create.
 
 ---
 
-<small>_Last known alteration made on this file: 2026-11-03_</small>
+<small>_Last known alteration made on this file: 2026-12-01_</small>
