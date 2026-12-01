@@ -28,9 +28,9 @@ the larger projects and prototype.
        
     > ![Final Prototype - Gameboy Advanced](/assets/images/final-gameboy-advanced.gif)
        
-    [View Code](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)
-
     [Download the Presentation PDF](/assets/images/final_presentation.pdf)
+    
+    [View Code](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)
 
 ### Reflexive Journal
 
@@ -44,20 +44,17 @@ the larger projects and prototype.
    
    [View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)
   
-   <img src="./assets/images/1-hello-world.png" alt="Hello World Challenge" width="300" />
+   <img src="./assets/images/1-hello-world.png" alt="Hello World Challenge" width="400"/>
    
-   <!-- > ![Hello World Challenge](./assets/images/1-hello-world.png) -->
-
-   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w1/hello-world)
-
    <sub>Teammate for the Hello World Project: [Felipe S. Paiva](https://feguri.github.io/cart253/)</sub>
-
+   
+   [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w1/hello-world)
 
 - **Instructions - City Skyline**
 
    [View Online](https://artcbranco.github.io/cart253/pr/w2/city-skyline)
 
-   > ![Instructions Challenge - City Skyline](/assets/images/2-city-skyline.png)
+   <img src="./assets/images/2-city-skyline.png" alt="Instructions Challenge - City Skyline" width="400"/>
 
    [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w2/city-skyline)
 
