@@ -41,9 +41,11 @@ the larger projects and prototype.
 ### Challenges:
 
 - **Hello World**
-
-  [View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)
-<img src="./assets/images/1-hello-world.png" alt="Hello World Challenge" width="300" />
+   
+   [View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)
+  
+   <img src="./assets/images/1-hello-world.png" alt="Hello World Challenge" width="300" />
+   
    <!-- > ![Hello World Challenge](./assets/images/1-hello-world.png) -->
 
    [View Code](https://github.com/artCBranco/cart253/tree/main/pr/w1/hello-world)
