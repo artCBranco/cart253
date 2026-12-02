@@ -33,7 +33,7 @@ the larger projects and prototype.
   |[View Online](https://artcbranco.github.io/cart253/pr/w1/hello-world)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/final/gameboy-advanced)|[Download the Presentation PDF](/assets/images/final_presentation.pdf)
   |Past Versions:</br>[Unadvanced](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)|</br>[Average](https://artcbranco.github.io/cart253/pr/w6/gameboy-average)|</br>[Acceptable](https://artcbranco.github.io/cart253/pr/w7/gameboy-acceptable)
 
-  <img src="../assets/images/final-gameboy-advanced.gif" alt="Final Prototype - Gameboy Advanced" width="500"/>
+  <img src="./assets/images/final-gameboy-advanced.gif" alt="Final Prototype - Gameboy Advanced" width="500"/>
 
 ---
 
