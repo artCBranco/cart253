@@ -191,7 +191,7 @@ the larger projects and prototype.
   |---------|-----------------------|-----------------------------------|
   |[View Online](https://artcbranco.github.io/cart253/pr/w3/gameboy-unadvanced)|[Read the code on Github](https://github.com/artCBranco/cart253/tree/main/pr/w3/gameboy-unadvanced)|Video / Screenshot of this project:
 
-  <img src="./assets/images/3-gameboy-unadvanced.gif" alt="Variables Prototype - Gameboy Unadvanced" width="500"/>
+  <img src="./assets/images/3-gameboy.gif" alt="Variables Prototype - Gameboy Unadvanced" width="500"/>
   
   |PROTOTYPE|Variables :|Let there be... Night!|
   |---------|-----------------------|-----------------------------------|
@@ -249,7 +249,7 @@ the larger projects and prototype.
 
 ## About Felipe C. Branco
 
-> ![Felipe Profile](./assets/images/profile.png)
+<img src="./assets/images/profile.png" alt="Felipe C. Branco - Profile Picture" width="500"/>
 
 Felipe C. Branco is a Graphic Designer living  
 in Montréal, Canada and currently learning  
