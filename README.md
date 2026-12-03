@@ -18,6 +18,10 @@ This repository accumulates **all weekly challenges**
 throughout the twelve weeks of classes, as well as  
 the larger projects and prototype.
 
+### View other course repositories:
+
+- [CART-211](https://artcbranco.github.io/cart211)
+
 ---
 
 ## Contents
@@ -265,4 +269,4 @@ desire to create.
 
 ---
 
-<small>_Last known alteration made on this file: 2026-12-01_</small>
+<small>_Last known alteration made on this file: 2026-12-02_</small>
